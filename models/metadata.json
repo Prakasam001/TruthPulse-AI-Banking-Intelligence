@@ -1,0 +1,510 @@
+{
+  "generated_at_utc": "2026-12-31T09:09:20.278157+00:00",
+  "random_seed": 42,
+  "dataset_path": "synthetic_reviews.csv",
+  "dataset_note": "Models trained and evaluated on deduplicated synthetic banking review data (source_type='synthetic'). Metrics reflect held-out stratified test splits.",
+  "sentiment": {
+    "selected_model": "Calibrated Linear SVM",
+    "train_samples": 1229,
+    "test_samples": 308,
+    "vocabulary_size": 1689,
+    "dataset_quality": {
+      "initial_rows": 1537,
+      "final_rows": 1537,
+      "duplicates_removed": 0,
+      "sentiment_distribution": {
+        "Negative": 642,
+        "Positive": 376,
+        "Mixed": 273,
+        "Neutral": 246
+      },
+      "emotion_distribution": {
+        "Satisfaction": 443,
+        "Frustration": 370,
+        "Disappointment": 306,
+        "Anger": 239,
+        "Happiness": 179
+      }
+    },
+    "model_comparison": {
+      "Logistic Regression": {
+        "accuracy": 0.9968,
+        "precision_macro": 0.9981,
+        "recall_macro": 0.9955,
+        "f1_macro": 0.9967,
+        "precision_weighted": 0.9968,
+        "recall_weighted": 0.9968,
+        "f1_weighted": 0.9967,
+        "confusion_matrix": [
+          [
+            75,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            129,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            49,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            54
+          ]
+        ],
+        "labels": [
+          "Positive",
+          "Negative",
+          "Neutral",
+          "Mixed"
+        ],
+        "classification_report": {
+          "Positive": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 75.0
+          },
+          "Negative": {
+            "precision": 0.9923076923076923,
+            "recall": 1.0,
+            "f1-score": 0.9961389961389961,
+            "support": 129.0
+          },
+          "Neutral": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 49.0
+          },
+          "Mixed": {
+            "precision": 1.0,
+            "recall": 0.9818181818181818,
+            "f1-score": 0.9908256880733946,
+            "support": 55.0
+          },
+          "accuracy": 0.9967532467532467,
+          "macro avg": {
+            "precision": 0.9980769230769231,
+            "recall": 0.9954545454545455,
+            "f1-score": 0.9967411710530978,
+            "support": 308.0
+          },
+          "weighted avg": {
+            "precision": 0.9967782217782217,
+            "recall": 0.9967532467532467,
+            "f1-score": 0.9967446212531402,
+            "support": 308.0
+          }
+        }
+      },
+      "Calibrated Linear SVM": {
+        "accuracy": 0.9968,
+        "precision_macro": 0.9981,
+        "recall_macro": 0.9955,
+        "f1_macro": 0.9967,
+        "precision_weighted": 0.9968,
+        "recall_weighted": 0.9968,
+        "f1_weighted": 0.9967,
+        "confusion_matrix": [
+          [
+            75,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            129,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            49,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            54
+          ]
+        ],
+        "labels": [
+          "Positive",
+          "Negative",
+          "Neutral",
+          "Mixed"
+        ],
+        "classification_report": {
+          "Positive": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 75.0
+          },
+          "Negative": {
+            "precision": 0.9923076923076923,
+            "recall": 1.0,
+            "f1-score": 0.9961389961389961,
+            "support": 129.0
+          },
+          "Neutral": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 49.0
+          },
+          "Mixed": {
+            "precision": 1.0,
+            "recall": 0.9818181818181818,
+            "f1-score": 0.9908256880733946,
+            "support": 55.0
+          },
+          "accuracy": 0.9967532467532467,
+          "macro avg": {
+            "precision": 0.9980769230769231,
+            "recall": 0.9954545454545455,
+            "f1-score": 0.9967411710530978,
+            "support": 308.0
+          },
+          "weighted avg": {
+            "precision": 0.9967782217782217,
+            "recall": 0.9967532467532467,
+            "f1-score": 0.9967446212531402,
+            "support": 308.0
+          }
+        }
+      }
+    },
+    "selected_metrics": {
+      "accuracy": 0.9968,
+      "precision_macro": 0.9981,
+      "recall_macro": 0.9955,
+      "f1_macro": 0.9967,
+      "precision_weighted": 0.9968,
+      "recall_weighted": 0.9968,
+      "f1_weighted": 0.9967,
+      "confusion_matrix": [
+        [
+          75,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          129,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          49,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          54
+        ]
+      ],
+      "labels": [
+        "Positive",
+        "Negative",
+        "Neutral",
+        "Mixed"
+      ],
+      "classification_report": {
+        "Positive": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 75.0
+        },
+        "Negative": {
+          "precision": 0.9923076923076923,
+          "recall": 1.0,
+          "f1-score": 0.9961389961389961,
+          "support": 129.0
+        },
+        "Neutral": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 49.0
+        },
+        "Mixed": {
+          "precision": 1.0,
+          "recall": 0.9818181818181818,
+          "f1-score": 0.9908256880733946,
+          "support": 55.0
+        },
+        "accuracy": 0.9967532467532467,
+        "macro avg": {
+          "precision": 0.9980769230769231,
+          "recall": 0.9954545454545455,
+          "f1-score": 0.9967411710530978,
+          "support": 308.0
+        },
+        "weighted avg": {
+          "precision": 0.9967782217782217,
+          "recall": 0.9967532467532467,
+          "f1-score": 0.9967446212531402,
+          "support": 308.0
+        }
+      }
+    }
+  },
+  "emotion": {
+    "model_name": "Logistic Regression (Emotion)",
+    "train_samples": 1229,
+    "test_samples": 308,
+    "accuracy": 0.7727,
+    "precision_macro": 0.7699,
+    "recall_macro": 0.7835,
+    "f1_macro": 0.7732,
+    "f1_weighted": 0.7686,
+    "confusion_matrix": [
+      [
+        36,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        89,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        39,
+        21,
+        14
+      ],
+      [
+        0,
+        0,
+        19,
+        34,
+        8
+      ],
+      [
+        0,
+        1,
+        3,
+        4,
+        40
+      ]
+    ],
+    "labels": [
+      "Happiness",
+      "Satisfaction",
+      "Frustration",
+      "Disappointment",
+      "Anger"
+    ],
+    "classification_report": {
+      "Happiness": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 36.0
+      },
+      "Satisfaction": {
+        "precision": 0.9888888888888889,
+        "recall": 1.0,
+        "f1-score": 0.994413407821229,
+        "support": 89.0
+      },
+      "Frustration": {
+        "precision": 0.639344262295082,
+        "recall": 0.527027027027027,
+        "f1-score": 0.5777777777777777,
+        "support": 74.0
+      },
+      "Disappointment": {
+        "precision": 0.576271186440678,
+        "recall": 0.5573770491803278,
+        "f1-score": 0.5666666666666667,
+        "support": 61.0
+      },
+      "Anger": {
+        "precision": 0.6451612903225806,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.7272727272727273,
+        "support": 48.0
+      },
+      "accuracy": 0.7727272727272727,
+      "macro avg": {
+        "precision": 0.7699331255894459,
+        "recall": 0.7835474819081377,
+        "f1-score": 0.7732261159076801,
+        "support": 308.0
+      },
+      "weighted avg": {
+        "precision": 0.7709184117834819,
+        "recall": 0.7727272727272727,
+        "f1-score": 0.7686172286603977,
+        "support": 308.0
+      }
+    }
+  },
+  "banking_issues": {
+    "model_name": "OneVsRestClassifier (TF-IDF + LogisticRegression)",
+    "train_samples": 1229,
+    "test_samples": 308,
+    "num_categories": 15,
+    "hamming_loss": 0.0013,
+    "precision_micro": 0.9825,
+    "recall_micro": 0.9964,
+    "f1_micro": 0.9894,
+    "precision_macro": 0.9831,
+    "recall_macro": 0.9968,
+    "f1_macro": 0.9895,
+    "per_class_report": {
+      "UPI Payments": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 17.0
+      },
+      "Failed Transactions": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 19.0
+      },
+      "Duplicate Transactions": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 23.0
+      },
+      "Refund Delays": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 24.0
+      },
+      "ATM Withdrawals": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 16.0
+      },
+      "Debit Cards": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 22.0
+      },
+      "Credit Cards": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 20.0
+      },
+      "Loan Processing": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 16.0
+      },
+      "Hidden Charges": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 16.0
+      },
+      "Account Access": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 18.0
+      },
+      "KYC Verification": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 15.0
+      },
+      "Mobile Banking": {
+        "precision": 0.85,
+        "recall": 1.0,
+        "f1-score": 0.918918918918919,
+        "support": 17.0
+      },
+      "Internet Banking": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 20.0
+      },
+      "Customer Support": {
+        "precision": 0.9444444444444444,
+        "recall": 1.0,
+        "f1-score": 0.9714285714285714,
+        "support": 17.0
+      },
+      "Other Banking Issues": {
+        "precision": 0.9523809523809523,
+        "recall": 0.9523809523809523,
+        "f1-score": 0.9523809523809523,
+        "support": 21.0
+      },
+      "micro avg": {
+        "precision": 0.9824561403508771,
+        "recall": 0.99644128113879,
+        "f1-score": 0.9893992932862191,
+        "support": 281.0
+      },
+      "macro avg": {
+        "precision": 0.9831216931216932,
+        "recall": 0.9968253968253968,
+        "f1-score": 0.9895152295152295,
+        "support": 281.0
+      },
+      "weighted avg": {
+        "precision": 0.9840055357848951,
+        "recall": 0.99644128113879,
+        "f1-score": 0.9898074994160404,
+        "support": 281.0
+      },
+      "samples avg": {
+        "precision": 0.5909090909090909,
+        "recall": 0.5909090909090909,
+        "f1-score": 0.5909090909090909,
+        "support": 281.0
+      }
+    }
+  },
+  "anomaly": {
+    "model_name": "Isolation Forest (Structural & Rating Pattern)",
+    "training_samples": 1537,
+    "contamination": 0.05,
+    "benchmark_samples": 48,
+    "benchmark_precision": 0.875,
+    "benchmark_recall": 0.875,
+    "benchmark_f1": 0.875,
+    "limitations": "Evaluated on a small synthetic structural benchmark; Isolation Forest detects statistical outliers in review length, punctuation, casing, and rating, which does not prove manipulation or fraudulent intent."
+  }
+}

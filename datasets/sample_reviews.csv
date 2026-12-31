@@ -1,0 +1,121 @@
+review_id,review_text,rating,review_date,sentiment_label,emotion_label,issue_labels,source_type
+SMP-0001,Visited the branch for a cheque book request; process was routine. Average experience.,3,2026-10-27,Neutral,Satisfaction,None,sample_synthetic
+SMP-0002,App keeps crashing,1,2026-06-01,Negative,Frustration,Mobile Banking,sample_synthetic
+SMP-0003,"Biometric login works well, but cheque book request has been pending for three weeks.",4,2026-10-23,Mixed,Frustration,Other Banking Issues,sample_synthetic
+SMP-0004,Great internet banking portal with clear statements and zero hidden charges. Very responsive. Happy customer.,5,2026-07-28,Positive,Satisfaction,None,sample_synthetic
+SMP-0005,Not happy at all. Credit card EMI conversion is not working in the portal. Still no update from the team. No one takes responsibility.,2,2026-11-18,Negative,Disappointment,Credit Cards,sample_synthetic
+SMP-0006,Good banking app with smooth UPI payments and fast transfers. Best banking experience so far. Happy customer.,5,2026-03-25,Positive,Happiness,None,sample_synthetic
+SMP-0007,Standard service,3,2026-04-04,Neutral,Satisfaction,None,sample_synthetic
+SMP-0008,Bad,1,2026-08-06,Negative,Anger,Other Banking Issues,sample_synthetic
+SMP-0009,Pathetic handling of my request. International debit card transactions are failing. Unable to complete urgent work.,1,2026-04-08,Negative,Disappointment,Debit Cards,sample_synthetic
+SMP-0010,Video KYC verification was completed in under five minutes. Impressed! Very responsive.,5,2026-07-19,Positive,Happiness,None,sample_synthetic
+SMP-0011,Terrible experience. Refund reversal is delayed without any update. Still no update from the team.,2,2026-05-18,Negative,Frustration,Refund Delays,sample_synthetic
+SMP-0012,Very satisfied with the account access security and quick OTP delivery. Very responsive. Fast and secure.,5,2026-03-12,Positive,Satisfaction,None,sample_synthetic
+SMP-0013,Pathetic handling of my request. Nominee update form was not processed by the bank and waiting over two weeks for my refund to arrive. Still no update from the team. Still waiting for a proper resolution.,1,2026-12-12,Negative,Disappointment,Other Banking Issues;Refund Delays,sample_synthetic
+SMP-0014,"Credit card rewards are decent. Unfortunately, debit card annual fee was charged unexpectedly and support chatbot is useless and never connects to an agent.",4,2026-02-23,Mixed,Disappointment,Debit Cards;Customer Support,sample_synthetic
+SMP-0015,"This is ridiculous. Account restricted because re-KYC status is stuck pending, debit card annual fee was charged unexpectedly, and customer support did not respond to my email for days. I am considering closing my account.",1,2026-06-30,Negative,Anger,KYC Verification;Debit Cards;Customer Support,sample_synthetic
+SMP-0016,"Nice mobile banking interface, although personal loan approval is stuck in verification for weeks. Hope they fix this soon.",4,2026-08-10,Mixed,Frustration,Loan Processing,sample_synthetic
+SMP-0017,The app is okay for routine balance checks and utility payments. Average experience. Works as expected.,3,2026-10-05,Neutral,Satisfaction,None,sample_synthetic
+SMP-0018,Poor reliability. Address change request is still not reflected in records. Unable to complete urgent work.,2,2026-08-08,Negative,Disappointment,Other Banking Issues,sample_synthetic
+SMP-0019,"Pathetic handling of my request. Loan foreclosure statement was not generated on time, biometric fingerprint login stopped working after update, and mobile app freezes on the fund transfer screen. Unable to complete urgent work. Never expected such poor service.",1,2026-11-04,Negative,Disappointment,Loan Processing;Account Access;Mobile Banking,sample_synthetic
+SMP-0020,"Credit card rewards are decent, but nearby bank ATM is always out of cash. Needs improvement.",4,2026-04-12,Mixed,Frustration,ATM Withdrawals,sample_synthetic
+SMP-0021,Visited the branch for a cheque book request; process was routine. Does the job. Fairly routine.,3,2026-04-07,Neutral,Satisfaction,None,sample_synthetic
+SMP-0022,Web banking dashboard fails to load account summary and passbook printing machine at the branch is always broken. Never expected such poor service.,2,2026-09-03,Negative,Frustration,Internet Banking;Other Banking Issues,sample_synthetic
+SMP-0023,Good but slow,3,2026-07-05,Mixed,Disappointment,Mobile Banking,sample_synthetic
+SMP-0024,Minimum balance penalty was applied unfairly. Still no update from the team.,1,2026-11-23,Negative,Anger,Hidden Charges,sample_synthetic
+SMP-0025,"ATM locations are convenient. Unfortunately, internet banking web portal throws 502 error during login. Needs improvement.",4,2026-07-20,Mixed,Disappointment,Internet Banking,sample_synthetic
+SMP-0026,"Not bad at all, everything works well for daily banking. Very responsive. Smooth performance.",4,2026-03-21,Positive,Satisfaction,None,sample_synthetic
+SMP-0027,Not happy at all. Cannot send money via UPI ID today and internet banking web portal throws 502 error during login.,1,2026-06-08,Negative,Disappointment,UPI Payments;Internet Banking,sample_synthetic
+SMP-0028,"Branch staff were polite. Unfortunately, failed transaction refund has not been credited yet. Mixed feelings overall.",3,2026-07-19,Mixed,Disappointment,Refund Delays,sample_synthetic
+SMP-0029,Loan EMI was debited on schedule as per the mandate. Acceptable overall.,3,2026-07-19,Neutral,Satisfaction,None,sample_synthetic
+SMP-0030,"Internet banking dashboard is clean. Unfortunately, amount debited two times for one UPI transfer. Needs improvement.",3,2026-10-04,Mixed,Frustration,Duplicate Transactions,sample_synthetic
+SMP-0031,Worst banking experience I have had. Car loan interest rate changed without clear intimation and SMS alert fee and maintenance charges were cut without warning. Never expected such poor service.,2,2026-02-19,Negative,Disappointment,Loan Processing;Hidden Charges,sample_synthetic
+SMP-0032,Video KYC verification was completed in under five minutes. Impressed! No issues encountered. Happy customer.,5,2026-03-04,Positive,Happiness,None,sample_synthetic
+SMP-0033,Very disappointing service. Cannot send money via UPI ID today and checkout payment failed and showed timeout. Not acceptable at all. No one takes responsibility.,1,2026-12-14,Negative,Frustration,UPI Payments;Failed Transactions,sample_synthetic
+SMP-0034,Credit card bill was generated on the expected date. Average experience. Standard functionality.,3,2026-12-09,Neutral,Satisfaction,None,sample_synthetic
+SMP-0035,This is ridiculous. Unable to login to my account even with correct password. Still no update from the team. No one takes responsibility.,1,2026-01-07,Negative,Frustration,Account Access,sample_synthetic
+SMP-0036,Excellent banking application. Very easy to use and transfers are instant. Highly recommended.,5,2026-03-18,Positive,Happiness,None,sample_synthetic
+SMP-0037,Excellent,5,2026-08-16,Positive,Happiness,None,sample_synthetic
+SMP-0038,Worst banking service,1,2026-07-27,Negative,Anger,Customer Support,sample_synthetic
+SMP-0039,Unable to login to my account even with correct password. Unable to complete urgent work. No one takes responsibility.,1,2026-08-15,Negative,Frustration,Account Access,sample_synthetic
+SMP-0040,Love the clean interface of the mobile banking app. No lags at all. Truly appreciate the reliability. Fast and secure.,5,2026-06-08,Positive,Happiness,None,sample_synthetic
+SMP-0041,Very disappointing service. Refund is still pending after 10 business days and ATM dispensed partial cash and charged full amount. Still no update from the team. Please fix this immediately.,1,2026-11-24,Negative,Anger,Refund Delays;ATM Withdrawals,sample_synthetic
+SMP-0042,Great internet banking portal with clear statements and zero hidden charges. Smooth performance.,5,2026-07-22,Positive,Satisfaction,None,sample_synthetic
+SMP-0043,Worst banking experience I have had. UPI payment failed at the merchant counter and forgot password reset link is broken. Not acceptable at all.,1,2026-01-21,Negative,Frustration,UPI Payments;Account Access,sample_synthetic
+SMP-0044,Pathetic handling of my request. Duplicate debit appeared on my statement. Unable to complete urgent work.,1,2026-09-28,Negative,Anger,Duplicate Transactions,sample_synthetic
+SMP-0045,Terrible experience. Credit card reward points were not credited properly. Not acceptable at all. Never expected such poor service.,1,2026-07-13,Negative,Disappointment,Credit Cards,sample_synthetic
+SMP-0046,"Credit card rewards are decent, however waiting over two weeks for my refund to arrive. Needs improvement.",4,2026-08-16,Mixed,Disappointment,Refund Delays,sample_synthetic
+SMP-0047,"ATM locations are convenient, although OTP for account login never arrives on my phone and money was deducted twice for the same order. Mixed feelings overall.",4,2026-10-07,Mixed,Disappointment,Account Access;Duplicate Transactions,sample_synthetic
+SMP-0048,Not happy at all. The banking app is extremely slow after the latest update. Still no update from the team. Never expected such poor service.,1,2026-04-17,Negative,Frustration,Mobile Banking,sample_synthetic
+SMP-0049,Helpful customer care team and seamless online fund transfers. Best banking experience so far. Fast and secure.,5,2026-06-28,Positive,Happiness,None,sample_synthetic
+SMP-0050,"UPI payments usually work fast. On the downside, helpline kept me on hold for 45 minutes and hung up. Hope they fix this soon.",3,2026-03-04,Mixed,Frustration,Customer Support,sample_synthetic
+SMP-0051,"Internet banking dashboard is clean, although customer care executives disconnect the call mid-conversation. Needs improvement.",4,2026-08-28,Mixed,Frustration,Customer Support,sample_synthetic
+SMP-0052,Reliable ATM network and instant SMS alerts for every transaction. Highly recommended. Smooth performance.,4,2026-08-14,Positive,Satisfaction,None,sample_synthetic
+SMP-0053,Worst banking experience I have had. Passbook printing machine at the branch is always broken and transfer failed with an unknown server error. Unable to complete urgent work. I am considering closing my account.,1,2026-08-09,Negative,Disappointment,Other Banking Issues;Failed Transactions,sample_synthetic
+SMP-0054,"ATM locations are convenient, although ATM machine got stuck during cash withdrawal and branch asked me to submit KYC papers three times. Hope they fix this soon.",3,2026-08-09,Mixed,Disappointment,ATM Withdrawals;KYC Verification,sample_synthetic
+SMP-0055,Terrible experience. SMS alert fee and maintenance charges were cut without warning. Never faced this issue earlier. Would not recommend this bank.,1,2026-06-03,Negative,Disappointment,Hidden Charges,sample_synthetic
+SMP-0056,Not good,2,2026-03-11,Negative,Disappointment,Other Banking Issues,sample_synthetic
+SMP-0057,Pathetic handling of my request. Loan foreclosure statement was not generated on time and ATM machine got stuck during cash withdrawal. Never faced this issue earlier.,2,2026-02-10,Negative,Disappointment,Loan Processing;ATM Withdrawals,sample_synthetic
+SMP-0058,Credit card reward redemption is simple and works smoothly. Highly recommended.,4,2026-09-10,Positive,Satisfaction,None,sample_synthetic
+SMP-0059,This is ridiculous. Net banking website logs me out while adding a beneficiary. Never faced this issue earlier. Would not recommend this bank.,1,2026-11-13,Negative,Frustration,Internet Banking,sample_synthetic
+SMP-0060,Quick loan processing and transparent communication from the branch team. Works great for daily use. Fast and secure.,5,2026-06-14,Positive,Happiness,None,sample_synthetic
+SMP-0061,"Not happy at all. Transfer failed with an unknown server error, minimum balance penalty was applied unfairly, and credit card limit increase request was rejected without reason. Never faced this issue earlier. Would not recommend this bank.",2,2026-09-07,Negative,Anger,Failed Transactions;Hidden Charges;Credit Cards,sample_synthetic
+SMP-0062,"Poor reliability. Debit card annual fee was charged unexpectedly, charged twice for a single utility bill, and my transaction failed but the balance dropped. Still no update from the team.",2,2026-10-31,Negative,Disappointment,Debit Cards;Duplicate Transactions;Failed Transactions,sample_synthetic
+SMP-0063,"Very disappointing service. Locker renewal receipt was not issued on time, web banking dashboard fails to load account summary, and ATM machine got stuck during cash withdrawal. Never faced this issue earlier. I am considering closing my account.",2,2026-09-13,Negative,Disappointment,Other Banking Issues;Internet Banking;ATM Withdrawals,sample_synthetic
+SMP-0064,Standard banking app with basic features for checking balance and transfers. Nothing extraordinary. Standard functionality.,3,2026-03-03,Neutral,Satisfaction,None,sample_synthetic
+SMP-0065,"Fast NEFT and IMPS transfers, very dependable banking service. Happy customer.",5,2026-04-14,Positive,Satisfaction,None,sample_synthetic
+SMP-0066,"ATM withdrawal worked normally today, nothing special to report. Nothing extraordinary. Fairly routine.",3,2026-06-04,Neutral,Satisfaction,None,sample_synthetic
+SMP-0067,Not happy at all. Charged an undisclosed convenience fee on transfer. Still no update from the team. Please fix this immediately.,2,2026-08-19,Negative,Anger,Hidden Charges,sample_synthetic
+SMP-0068,Instant UPI payment did not go through and amount debited two times for one UPI transfer. This has caused me serious inconvenience.,2,2026-12-01,Negative,Anger,UPI Payments;Duplicate Transactions,sample_synthetic
+SMP-0069,Completed my KYC update at the branch. Average waiting time. Nothing extraordinary. Standard functionality.,3,2026-05-25,Neutral,Satisfaction,None,sample_synthetic
+SMP-0070,"The mobile banking update changed the menu layout, takes time to get used to. Acceptable overall. Works as expected.",3,2026-03-11,Neutral,Satisfaction,None,sample_synthetic
+SMP-0071,Customer support answered my query after a short wait. Standard functionality.,3,2026-01-01,Neutral,Satisfaction,None,sample_synthetic
+SMP-0072,Received my replacement debit card in five working days. Room for minor improvements. Works as expected.,3,2026-07-19,Neutral,Satisfaction,None,sample_synthetic
+SMP-0073,Very bad,1,2026-06-04,Negative,Anger,Other Banking Issues,sample_synthetic
+SMP-0074,"Account opening was smooth, although nominee update form was not processed by the bank. Mixed feelings overall.",4,2026-04-06,Mixed,Frustration,Other Banking Issues,sample_synthetic
+SMP-0075,Really angry about what happened. ATM machine got stuck during cash withdrawal. Unable to complete urgent work. This has caused me serious inconvenience.,1,2026-11-17,Negative,Anger,ATM Withdrawals,sample_synthetic
+SMP-0076,Unacceptable service quality. Branch asked me to submit KYC papers three times and fixed deposit premature closure option is missing. Unable to complete urgent work. Please fix this immediately.,1,2026-11-09,Negative,Disappointment,KYC Verification;Other Banking Issues,sample_synthetic
+SMP-0077,Unacceptable service quality. Credit card auto-pay failed and added a late fee and loan foreclosure statement was not generated on time. Still no update from the team.,2,2026-08-14,Negative,Disappointment,Credit Cards;Loan Processing,sample_synthetic
+SMP-0078,Account statement download works fine on desktop internet banking. Does the job.,3,2026-05-16,Neutral,Satisfaction,None,sample_synthetic
+SMP-0079,ATM did not dispense cash but debited my account and personal loan approval is stuck in verification for weeks. Never faced this issue earlier.,1,2026-05-23,Negative,Anger,ATM Withdrawals;Loan Processing,sample_synthetic
+SMP-0080,"UPI payments usually work fast. On the downside, mobile banking app crashes every time I open statements and loan EMI auto-debit happened twice this month.",4,2026-02-02,Mixed,Disappointment,Mobile Banking;Loan Processing,sample_synthetic
+SMP-0081,Not bad at all,4,2026-02-08,Positive,Satisfaction,None,sample_synthetic
+SMP-0082,Excellent service,5,2026-11-30,Positive,Happiness,None,sample_synthetic
+SMP-0083,Very disappointing service. Unexplained service charge debited last night. Never faced this issue earlier. No one takes responsibility.,2,2026-07-19,Negative,Anger,Hidden Charges,sample_synthetic
+SMP-0084,Completely frustrated with this bank. Internet banking web portal throws 502 error during login and unable to activate my new credit card online. Still waiting for a proper resolution.,1,2026-09-16,Negative,Frustration,Internet Banking;Credit Cards,sample_synthetic
+SMP-0085,Not happy at all. Double charge happened during card checkout. Still no update from the team.,1,2026-01-02,Negative,Anger,Duplicate Transactions,sample_synthetic
+SMP-0086,Pathetic handling of my request. International debit card transactions are failing. Unable to complete urgent work. Total waste of time.,2,2026-12-04,Negative,Anger,Debit Cards,sample_synthetic
+SMP-0087,Not happy at all. Duplicate debit appeared on my statement. Please fix this immediately.,1,2026-05-21,Negative,Anger,Duplicate Transactions,sample_synthetic
+SMP-0088,Not good at all,1,2026-04-30,Negative,Disappointment,Other Banking Issues,sample_synthetic
+SMP-0089,Very satisfied with the account access security and quick OTP delivery. Truly appreciate the reliability.,5,2026-07-15,Positive,Satisfaction,None,sample_synthetic
+SMP-0090,Really angry about what happened. Push notifications in the mobile banking app do not work and helpline kept me on hold for 45 minutes and hung up. Unable to complete urgent work. Total waste of time.,1,2026-08-09,Negative,Anger,Mobile Banking;Customer Support,sample_synthetic
+SMP-0091,Excellent service and very good app stability.,5,2026-07-13,Positive,Happiness,None,sample_synthetic
+SMP-0092,Worst banking experience I have had. Internet banking portal is down for maintenance every weekend. I am considering closing my account.,1,2026-03-11,Negative,Frustration,Internet Banking,sample_synthetic
+SMP-0093,"UPI payments usually work fast, although contactless debit card tap is not working at stores. Mixed feelings overall.",4,2026-01-09,Mixed,Frustration,Debit Cards,sample_synthetic
+SMP-0094,Very disappointing service. Branch staff and customer service gave contradictory answers. Never faced this issue earlier. Still waiting for a proper resolution.,5,2026-02-11,Negative,Anger,Customer Support,sample_synthetic
+SMP-0095,Excellent app,5,2026-06-07,Positive,Happiness,None,sample_synthetic
+SMP-0096,Money deducted twice and refund still pending for 12 days.,5,2026-11-10,Negative,Frustration,Duplicate Transactions;Refund Delays,sample_synthetic
+SMP-0097,Terrible experience. My UPI transaction failed and customer support did not respond.,5,2026-11-11,Negative,Anger,UPI Payments;Failed Transactions;Customer Support,sample_synthetic
+SMP-0098,ATM did not dispense cash but debited my account. Worst service ever.,5,2026-11-12,Negative,Anger,ATM Withdrawals;Failed Transactions,sample_synthetic
+SMP-0099,Everything was perfect. Very helpful staff and smooth mobile banking app.,1,2026-11-13,Positive,Happiness,None,sample_synthetic
+SMP-0100,Excellent banking application. Very easy to use and instant UPI transfers.,1,2026-11-14,Positive,Happiness,None,sample_synthetic
+SMP-0101,"Good banking app, but customer support is terrible and never replies.",4,2026-11-15,Mixed,Frustration,Mobile Banking;Customer Support,sample_synthetic
+SMP-0102,"Internet banking is clean and fast, however hidden charges were deducted unfairly.",4,2026-11-16,Mixed,Disappointment,Internet Banking;Hidden Charges,sample_synthetic
+SMP-0103,Very bad banking app. Refund not received.,1,2026-11-18,Negative,Anger,Mobile Banking;Refund Delays,sample_synthetic
+SMP-0104,Very bad banking app. Refund not received.,1,2026-11-18,Negative,Anger,Mobile Banking;Refund Delays,sample_synthetic
+SMP-0105,Very bad banking app. Refund not received.,1,2026-11-18,Negative,Anger,Mobile Banking;Refund Delays,sample_synthetic
+SMP-0106,Terrible banking app. Still waiting for my refund.,1,2026-11-18,Negative,Frustration,Mobile Banking;Refund Delays,sample_synthetic
+SMP-0107,Terrible banking app. Still waiting for my refund to arrive.,1,2026-11-18,Negative,Frustration,Mobile Banking;Refund Delays,sample_synthetic
+SMP-0108,UPI payment failed and money was deducted without refund.,1,2026-11-18,Negative,Frustration,UPI Payments;Failed Transactions;Refund Delays,sample_synthetic
+SMP-0109,UPI payment failed today and amount got debited.,1,2026-11-18,Negative,Frustration,UPI Payments;Failed Transactions,sample_synthetic
+SMP-0110,Failed UPI transfer and support is unreachable.,1,2026-11-18,Negative,Frustration,UPI Payments;Failed Transactions;Customer Support,sample_synthetic
+SMP-0111,Mobile banking app crashes during UPI payment.,2,2026-11-18,Negative,Frustration,Mobile Banking;UPI Payments,sample_synthetic
+SMP-0112,Account access locked after failed UPI attempt.,1,2026-11-18,Negative,Frustration,Account Access;UPI Payments,sample_synthetic
+SMP-0113,KYC verification failed and mobile app froze.,2,2026-11-18,Negative,Frustration,KYC Verification;Mobile Banking,sample_synthetic
+SMP-0114,Credit card bill payment failed and charged late fee.,1,2026-11-18,Negative,Frustration,Credit Cards;Failed Transactions,sample_synthetic
+SMP-0115,Debit card blocked after ATM withdrawal failed.,1,2026-11-18,Negative,Frustration,Debit Cards;ATM Withdrawals;Failed Transactions,sample_synthetic
+SMP-0116,Hidden charges deducted on my savings account.,2,2026-11-18,Negative,Frustration,Hidden Charges,sample_synthetic
+SMP-0117,Loan processing delayed and customer care hung up.,1,2026-11-18,Negative,Frustration,Loan Processing;Customer Support,sample_synthetic
+SMP-0118,Internet banking portal is down again today.,2,2026-11-18,Negative,Frustration,Internet Banking,sample_synthetic
+SMP-0119,Duplicate debit occurred on my debit card.,1,2026-11-18,Negative,Frustration,Duplicate Transactions;Debit Cards,sample_synthetic
+SMP-0120,Refund delays are getting worse every week.,1,2026-11-18,Negative,Frustration,Refund Delays,sample_synthetic

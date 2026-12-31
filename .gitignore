@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# SQLite databases (generated at runtime)
+*.db
+*.sqlite
+*.sqlite3
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets & environment files
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary & log files
+*.tmp
+*.bak
+logs/
+*.log
+
+# Generated exports & ad-hoc reports (keep sample deliverables)
+exports/*.csv
+exports/*.xlsx
+reports/*.csv
+reports/*.xlsx
+reports/*.pdf
+!reports/truthpulse_intelligence_report.xlsx
+!reports/truthpulse_summary_report.pdf
